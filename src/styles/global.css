@@ -171,8 +171,10 @@
     outline-offset: 3px;
   }
 
+  /* Highlight geometry is UA-determined and can't be padded; a stronger wash
+     keeps the thin band legible against the generous reading line-height. */
   ::selection {
-    background: color-mix(in srgb, var(--accent) 20%, transparent);
+    background: color-mix(in srgb, var(--accent) 40%, transparent);
     color: var(--foreground);
   }
 }
