@@ -14,7 +14,17 @@ const currentYear = new Date().getFullYear();
 <footer class="outer mt-[var(--space-section)] border-t border-border">
   <div class="inner grid gap-10 py-12 text-center md:grid-cols-3 md:items-center md:gap-8 md:text-left">
     <div>
-      <a href="/" class="wordmark">{siteConfig.name}</a>
+      <div class="flex items-center justify-center gap-2 md:justify-start">
+        <a href="/" class="wordmark">{siteConfig.name}</a>
+        <a
+          href="/rss.xml"
+          class="inline-grid place-items-center text-muted-foreground transition-colors hover:text-accent focus-visible:text-accent"
+          aria-label="Subscribe via RSS feed"
+          title="RSS feed"
+        >
+          <LocalIcon name="rss" className="h-[0.95rem] w-[0.95rem]" />
+        </a>
+      </div>
       <p class="mt-2 text-xs text-muted-foreground">&copy; {currentYear}. All rights reserved.</p>
     </div>
 

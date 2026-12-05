@@ -39,6 +39,18 @@ const isCurrentPath = (href: string) =>
           </svg>
         </a>
 
+        <a
+          href="/rss.xml"
+          class="icon-btn hidden sm:inline-grid"
+          aria-label="Subscribe via RSS feed"
+          title="RSS feed"
+        >
+          <svg aria-hidden="true" class="h-[1.05rem] w-[1.05rem]" viewBox="0 0 24 24" fill="none">
+            <circle cx="5" cy="19" r="1.25" fill="currentColor" />
+            <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+          </svg>
+        </a>
+
         <button
           type="button"
           class="theme-switch ml-1"
@@ -158,6 +170,28 @@ const isCurrentPath = (href: string) =>
           </li>
         ))
       }
+      <li>
+        <a
+          href="/rss.xml"
+          class="flex items-center gap-3 border-b border-border py-4 text-2xl font-semibold tracking-tight"
+        >
+          <svg
+            aria-hidden="true"
+            class="h-5 w-5 text-muted-foreground"
+            viewBox="0 0 24 24"
+            fill="none"
+          >
+            <circle cx="5" cy="19" r="1.25" fill="currentColor" />
+            <path
+              d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+            />
+          </svg>
+          RSS feed
+        </a>
+      </li>
     </ul>
   </nav>
 </div>
