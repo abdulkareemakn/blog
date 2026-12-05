@@ -11,7 +11,7 @@ import mdx from "@astrojs/mdx";
 
 export default defineConfig({
   site: siteConfig.siteUrl,
-  trailingSlash: "always",
+  trailingSlash: "ignore",
   integrations: [
     expressiveCode(),
     sitemap({
